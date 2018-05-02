@@ -13,6 +13,8 @@ https://i.imgur.com/b797Ql6.png
 
 **If you want to immediately create the mock data simply use;**
 
+`using MockDatabase.API`
+
 `SeedingConfigurationBuilder<TContext> builder = new SeedingConfigurationBuilder<TContext>();`
 
  `var data = builder.Build();`
