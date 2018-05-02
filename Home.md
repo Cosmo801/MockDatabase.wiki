@@ -1,6 +1,6 @@
 # MockDatabase
 
-## How to use
+## Usage
 
 1. Create a class and inherit MockContext
 2. Define entities on the class as generic type parameters of MockCollections
@@ -10,6 +10,12 @@
 https://i.imgur.com/XkqgEfw.png
 
 https://i.imgur.com/b797Ql6.png
+
+**If you want to immediately create the mock data simply use;**
+
+`SeedingConfigurationBuilder builder = new SeedingConfigurationBuilder<TContext>();`
+
+ `var data = builder.Build();`
 
 
 ## How it works
