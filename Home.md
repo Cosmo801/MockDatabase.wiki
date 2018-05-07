@@ -2,9 +2,9 @@
 
 ## Usage
 
-1. Create a class and inherit MockContext
-2. Define entities on the class as generic type parameters of MockCollections
-3. Use the SeedingConfigurationBuilder<TContext> to create the database
+1. Create a class and inherit MockContext (located in MockDatabase.Context namespace)
+2. Define entities on the class as generic type parameters of MockCollections (located in MockDatabase.Context namespace)
+3. Use the SeedingConfigurationBuilder<TContext> to create the database (MockDatabase.API)
 4. You can access the entities as properties defined on the MockContext concrete class
 
 https://i.imgur.com/XkqgEfw.png
